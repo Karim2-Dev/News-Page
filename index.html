@@ -1,0 +1,158 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News Home Page</title>
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="back-drop"></div>
+    <div class="container">
+      <nav class="navbar mb-3 pt-5 pb-3">
+        <!-- Logo -->
+        <img class="logo" src="./assets/images/logo.svg" alt="" />
+        <!-- Navbar's Links -->
+        <ul
+          class="nav-links list-unstyled d-flex gap-4 align-items-center justify-content-evently mb-0"
+        >
+          <li><a class="text-decoration-none active" href="#">Home</a></li>
+          <li><a class="text-decoration-none" href="#">New</a></li>
+          <li><a class="text-decoration-none" href="#">Popular</a></li>
+          <li><a class="text-decoration-none" href="#">Trending</a></li>
+          <li><a class="text-decoration-none" href="#">Categories</a></li>
+        </ul>
+
+        <!-- Btn  -->
+        <button class="btn d-none" id="nav-btn">
+          <img src="./assets/images/icon-menu.svg" alt="" />
+        </button>
+      </nav>
+      <!-- Side Bar -->
+      <div class="side-bar h-100 w-75 position-fixed top-0 end-0 p-3">
+        <!-- Btn Close Side Bar -->
+        <button class="btn close-sidebar">
+          <img src="./assets/images/icon-menu-close.svg" alt="" />
+        </button>
+        <!-- Links Side Bar -->
+        <ul class="nav-links list-unstyled d-flex flex-column gap-3 mb-0">
+          <li><a class="text-decoration-none active" href="#">Home</a></li>
+          <li><a class="text-decoration-none" href="#">New</a></li>
+          <li><a class="text-decoration-none" href="#">Popular</a></li>
+          <li><a class="text-decoration-none" href="#">Trending</a></li>
+          <li><a class="text-decoration-none" href="#">Categories</a></li>
+        </ul>
+      </div>
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="row">
+          <div class="col-md-8 col-lg-8 mb-5">
+            <div class="img-box">
+              <img
+                class="img-fluid desktop"
+                src="./assets/images/image-web-3-desktop.jpg"
+                alt=""
+              />
+              <img
+                class="img-fluid d-none mobile"
+                src="./assets/images/image-web-3-mobile.jpg"
+                alt=""
+              />
+            </div>
+            <div
+              class="title-box d-flex pt-3 gap-5 align-items-center justify-content-evently"
+            >
+              <h1 class="fw-bolder m-0">The Bright Future of Web 3.0?</h1>
+              <div class="pragraph-box">
+                <p class="mb-4">
+                  We dive into the next evolution of the web that claims to put
+                  power of the platforms back into the hands of the people. But
+                  is it really fulfilling its promise?
+                </p>
+                <button class="hero-btn btn m-0 fw-bold">Read More</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 col-lg-4">
+            <div class="second-hero p-3">
+              <h2 class="mb-4">New</h2>
+              <div class="news">
+                <h6>Hydrogen VS Electric cars</h6>
+                <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+              </div>
+              <div class="news">
+                <h6>Hydrogen VS Electric cars</h6>
+                <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+              </div>
+              <div class="news">
+                <h6>Hydrogen VS Electric cars</h6>
+                <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Hero Section -->
+      <div class="trends mt-3 mb-3">
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="trend-box d-flex gap-4 align-items-center justify-content-evently mb-3"
+            >
+              <img
+                class="img-fluid"
+                src="./assets/images/image-retro-pcs.jpg"
+                alt=""
+              />
+
+              <div class="title">
+                <h4>01</h4>
+                <h6>Reviving Retro PCs</h6>
+                <p>What happens When old PCs are given modern upgrades?</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="trend-box d-flex gap-4 align-items-center justify-content-evently mb-3"
+            >
+              <img
+                class="img-fluid"
+                src="./assets/images/image-top-laptops.jpg"
+                alt=""
+              />
+
+              <div class="title">
+                <h4>02</h4>
+                <h6>Top 10 Laptops of 2022</h6>
+                <p>Our best picks for various needs and budgets</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="trend-box d-flex gap-4 align-items-center justify-content-evently mb-3"
+            >
+              <img
+                class="img-fluid"
+                src="./assets/images/image-gaming-growth.jpg"
+                alt=""
+              />
+
+              <div class="title">
+                <h4>03</h4>
+                <h6>The Growth of Gaming</h6>
+                <p>How the pandemic has sparked fresh opportunities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/all.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
